@@ -8,7 +8,7 @@
 
 ### 診断結果の詳細
 
-[こちら](Results)
+[診断結果の詳細はこちら](Results)
 
 [こちらのリンクから]
 (https://github.com/c90c42e5/intro_git/wiki/Home/)
